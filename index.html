@@ -1,32 +1,84 @@
-<!DOCTYPE html>
-<html lang="pt">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Locadora Alpha - Frota</title>
-    <style>
-        body { font-family: sans-serif; line-height: 1.6; margin: 0; padding: 20px; background: #f4f4f4; }
-        .carro { background: white; padding: 15px; margin-bottom: 10px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
-        h2 { color: #333; }
-        button { background: #007bff; color: white; border: none; padding: 10px 15px; border-radius: 5px; cursor: pointer; }
+header {
+            background-color: #1a1a1a; color: white;
+            padding: 2rem; text-align: center; box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Container da Frota */
+        #frota {
+            display: flex; flex-wrap: wrap; justify-content: center;
+            gap: 20px; padding: 40px 20px;
+        }
+
+        /* Cartão do Carro */
+        .carro {
+            background: white; width: 300px; border-radius: 15px;
+            overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex; flex-direction: column;
+        }
+
+        .carro:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+        }
+
+        /* Detalhes do Carro */
+        .carro-info { padding: 20px; text-align: center; }
+
+        .carro h3 { margin: 0 0 10px 0; color: #1a1a1a; font-size: 1.5rem; }
+
+        .preco { 
+            font-size: 1.2rem; color: #2ecc71; font-weight: bold; margin-bottom: 20px; 
+        }
+
+        /* Botão Moderno */
+        button {
+            background-color: #007bff; color: white; border: none;
+            padding: 12px 25px; border-radius: 25px; font-weight: bold;
+            cursor: pointer; transition: background 0.3s; width: 100%;
+        }
+
+        button:hover { background-color: #0056b3; }
+
+        footer { text-align: center; padding: 20px; color: #666; font-size: 0.9rem; }
     </style>
 </head>
 <body>
-    <h1>Nossa Frota</h1>
-    <section id="frota">
-        <div class="carro">
+
+<header>
+    <h1>Locadora Alpha</h1>
+    <p>A melhor frota para a tua próxima viagem</p>
+</header>
+
+<section id="frota">
+    <div class="carro">
+        <div class="carro-info">
             <h3>SUV Premium</h3>
-            <p>A partir de R$ 150/dia</p>
+            <p class="preco">R$ 150 <small>/dia</small></p>
             <button>Reservar Agora</button>
         </div>
-        <div class="carro">
+    </div>
+
+    <div class="carro">
+        <div class="carro-info">
             <h3>Sedan Económico</h3>
-            <p>A partir de R$ 90/dia</p>
+            <p class="preco">R$ 90 <small>/dia</small></p>
             <button>Reservar Agora</button>
         </div>
-    </section>
-    <footer>
-        <p>&copy; 2026 Locadora Alpha - Todos os direitos reservados.</p>
-    </footer>
+    </div>
+
+    <div class="carro">
+        <div class="carro-info">
+            <h3>Desportivo Luxo</h3>
+            <p class="preco">R$ 450 <small>/dia</small></p>
+            <button>Reservar Agora</button>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Locadora Alpha - Experiência AWS Cloud</p>
+</footer>
+
 </body>
 </html>
